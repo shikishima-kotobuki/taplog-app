@@ -26,7 +26,7 @@ export default function SettingsScreen() {
 
   const handleNavigateToCategories = () => {
     Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-    router.push("./categories");
+    router.push("/settings/categories");
   };
 
   const generateCSV = async () => {
